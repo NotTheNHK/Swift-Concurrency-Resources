@@ -1,4 +1,4 @@
-- [SE-0564: Split continuations](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0564-split-continuations.md) [Active review (November 4...18, 2026)]
+- [SE-0564: Split continuations](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0564-split-continuations.md) [Accepted]
 
 - [SE-0553: Task Identity](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0553-task-identity.md) [Accepted]
 
