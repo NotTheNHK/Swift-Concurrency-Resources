@@ -1,3 +1,5 @@
+- [SE-0568: Task cancellation scopes](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0568-task-cancellation-scopes.md) [Active Review (November 19...December 2, 2026)]
+
 - [SE-0564: Split continuations](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0564-split-continuations.md) [Accepted]
 
 - [SE-0553: Task Identity](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0553-task-identity.md) [Accepted]
