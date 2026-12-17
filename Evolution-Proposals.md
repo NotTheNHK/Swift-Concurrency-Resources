@@ -1,3 +1,5 @@
+- [SE-0574: Synchronous withTaskCancellationHandler and withTaskPriorityEscalationHandler](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0574-sync-cancellation-escalation-handlers.md) [Active review (December 16, 2026...January 5, 2027)]
+
 - [SE-0568: Task cancellation scopes](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0568-task-cancellation-scopes.md) [Accepted]
 
 - [SE-0564: Split continuations](https://github.com/swiftlang/swift-evolution/blob/main/proposals/0564-split-continuations.md) [Accepted]
